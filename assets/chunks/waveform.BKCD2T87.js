@@ -1,1 +1,0 @@
-function t($,n,c,e,s=18){const o=`v-${s}h${c/2}v${s}h${c/2}`;return`M${$} ${n}${o.repeat(e)}`}function u($){const n=Math.min(4,$/4);return`M0 0 L${n} -12 H${$-n} L${$} 0 L${$-n} 12 H${n} Z`}export{u as b,t as c};
